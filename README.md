@@ -6,6 +6,7 @@ A growing collection of things I learn, discover, and want to revisit throughout
 
 - [MLE Prep](https://chengz.art/zh/mle-prep)
 - [一亩三分地 (1Point3Acres) · Thread #1199240](https://www.1point3acres.com/bbs/thread-1199240-1-1.html)
+- [一亩三分地 (1Point3Acres) · Thread #1127325](https://www.1point3acres.com/bbs/thread-1127325-1-1.html)
 
 ## What I Keep Here
 
